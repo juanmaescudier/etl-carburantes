@@ -225,3 +225,6 @@ __marimo__/
 # Ignora los bloqueos y copias de seguridad de Visual Paradigm
 *.lck
 *.bak_*
+
+# Ignora los archivos .mp4
+*.mp4
